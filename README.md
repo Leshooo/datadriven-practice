@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Medium | 2026-11-18 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-18 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-11-16 |
-| [Where You Stand](./practice/sql/where-you-stand) | SQL | Easy | 2026-11-12 |
+| [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-11-12 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-12 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Easy | 2026-11-12 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-26 |
