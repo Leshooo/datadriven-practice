@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-26 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-10-26 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-10-25 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-10-25 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-25 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-25 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-25 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-10-25 |
