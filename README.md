@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-11-22 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-22 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-11-19 |
-| [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-11-18 |
+| [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-11-18 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-11-18 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-18 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-16 |
