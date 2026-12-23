@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-16 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-11-12 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-12 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-12 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-12 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-26 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-10-26 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-10-25 |
