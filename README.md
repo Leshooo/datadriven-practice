@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-11-25 |
-| [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-23 |
+| [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-11-23 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-11-22 |
