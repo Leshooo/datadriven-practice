@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-11-19 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-11-18 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-11-18 |
-| [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-18 |
+| [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-18 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-16 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-11-12 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-12 |
