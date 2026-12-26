@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-26 |
 | [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-12-26 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-11-25 |
 | [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-11-23 |
