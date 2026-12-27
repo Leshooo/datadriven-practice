@@ -1,5 +1,5 @@
 --select * from products
-select distinct p.category,
+select p.category,
        count(distinct t.product_id) products_sold,
        sum(t.total_amount) total_revenue
 from transactions t
