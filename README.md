@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-28 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-27 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-12-27 |
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-12-27 |
