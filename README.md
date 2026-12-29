@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-12-29 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-28 |
 | [Slow Company](./practice/sql/slow-company) | SQL | Medium | 2026-12-28 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-28 |
