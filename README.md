@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-12-30 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-12-29 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-29 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-29 |
