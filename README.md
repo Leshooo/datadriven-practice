@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/leshoo), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Razor Thin Margins](./practice/sql/razor-thin-margins) | SQL | Easy | 2026-12-31 |
 | [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-30 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-30 |
 | [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-12-30 |
